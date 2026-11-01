@@ -1,0 +1,20 @@
+{
+  "scenario": "multi_client_wan",
+  "runs": 3,
+  "clients": 3,
+  "files_per_flow": 100,
+  "base_seed": 20261030,
+  "detectors": [
+    "FACK",
+    "RACK",
+    "XLP"
+  ],
+  "data_kind": "PACKET_SIMULATION",
+  "model": "models/published_xlp_tree.json",
+  "fack_threshold": 3,
+  "rack_unit": 1.0,
+  "reorder_probability": 0.03,
+  "reorder_extra_ms": 10.0,
+  "ack_loss_probability": 0.0,
+  "wired_loss_sampling": "uniform over [0.02, 0.12] per run; paired across detectors"
+}

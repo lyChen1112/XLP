@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "feature_names": [
+    "gamma",
+    "alpha",
+    "lambda"
+  ],
+  "nodes": [
+    {
+      "feature": "gamma",
+      "threshold": 1.0647433042123418,
+      "left": 1,
+      "right": 16,
+      "label": null
+    },
+    {
+      "feature": "lambda",
+      "threshold": 3.4719755415942455,
+      "left": 2,
+      "right": 9,
+      "label": null
+    },
+    {
+      "feature": "lambda",
+      "threshold": 2.9511352306050815,
+      "left": 3,
+      "right": 6,
+      "label": null
+    },
+    {
+      "feature": "lambda",
+      "threshold": 2.18953079409538,
+      "left": 4,
+      "right": 5,
+      "label": null
+    },
+    {
+      "feature": null,
+      "threshold": 0.0,
+      "left": -1,
+      "right": -1,
+      "label": 0
+    },
+    {
+      "feature": null,
+      "threshold": 0.0,
+      "left": -1,
+      "right": -1,
+      "label": 0
+    },
+    {
+      "feature": "lambda",
+      "threshold": 3.2267679630122323,
+      "left": 7,
+      "right": 8,
+      "label": null
+    },
+    {
+      "feature": null,
+      "threshold": 0.0,
+      "left": -1,
+      "right": -1,
+      "label": 1
+    },
+    {
+      "feature": null,
+      "threshold": 0.0,
+      "left": -1,
+      "right": -1,
+      "label": 0
+    },
+    {
+      "feature": "lambda",
+      "threshold": 4.269838596130248,
+      "left": 10,
+      "right": 13,
+      "label": null
+    },
+    {
+      "feature": "lambda",
+      "threshold": 3.982908461353793,
+      "left": 11,
+      "right": 12,
+      "label": null
+    },
+    {
+      "feature": null,
+      "threshold": 0.0,
+      "left": -1,
+      "right": -1,
+      "label": 1
+    },
+    {
+      "feature": null,
+      "threshold": 0.0,
+      "left": -1,
+      "right": -1,
+      "label": 1
+    },
+    {
+      "feature": "lambda",
+      "threshold": 5.533512947359943,
+      "left": 14,
+      "right": 15,
+      "label": null
+    },
+    {
+      "feature": null,
+      "threshold": 0.0,
+      "left": -1,
+      "right": -1,
+      "label": 0
+    },
+    {
+      "feature": null,
+      "threshold": 0.0,
+      "left": -1,
+      "right": -1,
+      "label": 1
+    },
+    {
+      "feature": "gamma",
+      "threshold": 1.1818414447853933,
+      "left": 17,
+      "right": 24,
+      "label": null
+    },
+    {
+      "feature": "lambda",
+      "threshold": 1.1106732599668334,
+      "left": 18,
+      "right": 21,
+      "label": null
+    },
+    {
+      "feature": "lambda",
+      "threshold": 1.0534600908980236,
+      "left": 19,
+      "right": 20,
+      "label": null
+    },
+    {
+      "feature": null,
+      "threshold": 0.0,
+      "left": -1,
+      "right": -1,
+      "label": 1
+    },
+    {
+      "feature": null,
+      "threshold": 0.0,
+      "left": -1,
+      "right": -1,
+      "label": 0
+    },
+    {
+      "feature": "lambda",
+      "threshold": 6.593784330823116,
+      "left": 22,
+      "right": 23,
+      "label": null
+    },
+    {
+      "feature": null,
+      "threshold": 0.0,
+      "left": -1,
+      "right": -1,
+      "label": 1
+    },
+    {
+      "feature": null,
+      "threshold": 0.0,
+      "left": -1,
+      "right": -1,
+      "label": 1
+    },
+    {
+      "feature": null,
+      "threshold": 0.0,
+      "left": -1,
+      "right": -1,
+      "label": 1
+    }
+  ]
+}
