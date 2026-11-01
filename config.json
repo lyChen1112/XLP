@@ -1,0 +1,54 @@
+{
+  "reported_experiment_settings": {
+    "clients": 3,
+    "per_client_access_mbps": 10.0,
+    "file_bytes": 10000000,
+    "requests_per_client": 100,
+    "mobility_area_m2": 450,
+    "ap_queue_bytes": 524288,
+    "wired_loss_probability_min": 0.02,
+    "wired_loss_probability_max": 0.12
+  },
+  "simulation_assumptions_not_specified_in_source": {
+    "ns3_release": "3.46.1",
+    "ns3_stop_time_s": 30000,
+    "wifi_standard": "802.11g",
+    "wifi_rate_mbps": 54,
+    "wired_rate_mbps": 100,
+    "wired_delay_ms": 10,
+    "loss_profile_sweep_wired_delay_ms": 23.5,
+    "client_random_walk_speed_mps": 1.0,
+    "transport_payload_bytes": 1400,
+    "initial_congestion_window_packets": 10,
+    "congestion_control": "TCP Reno-like AIMD shared by FACK, RACK and XLP",
+    "rack_reordering_window": "minRTT * reo_wnd_incr / 4",
+    "wired_loss_direction": "server-to-AP data path; reverse ACK path is lossless by default, because loss direction is not specified",
+    "python_event_model": {
+      "ack_loss_probability_default": 0.0,
+      "reorder_probability_default": 0.03,
+      "reorder_extra_delay_ms": 10.0,
+      "rtt_jitter_ms": 2.0
+    },
+    "fack_later_sack_threshold": 3,
+    "loss_profile_sweep_profiles": "good/median/poor use reported average loss, bandwidth and 47 ms RTT; mixture samples one profile per flow (per run in the one-client NS-3 profile mode)",
+    "xlp_features": {
+      "gamma": "elapsed time / max(SRTT, latest ACK RTT)",
+      "alpha": "latest delivered sequence - candidate sequence",
+      "lambda": "smoothed RTT deviation in milliseconds"
+    },
+    "xlp_lambda_scale": 1000.0,
+    "reported_retransmission_ratio_denominator": "original data packets",
+    "reported_rto_ratio_denominator": "file transfers with >=1 RTO / all file transfers",
+    "ns3_transport": "custom reliable-UDP application transport with TCP-like AIMD, SACK, retransmission and RTO"
+  },
+  "runs": {
+    "base_seed": 20261030,
+    "detectors": ["FACK", "RACK", "XLP"]
+  },
+  "akamai_profile_parameters_reported_in_source": {
+    "good": {"average_loss_probability": 0.30, "average_bandwidth_mbps": 3.0, "average_delay_ms": 47.0},
+    "median": {"average_loss_probability": 0.36, "average_bandwidth_mbps": 1.7, "average_delay_ms": 47.0},
+    "poor": {"average_loss_probability": 0.41, "average_bandwidth_mbps": 1.4, "average_delay_ms": 47.0},
+    "mixture": "randomly selects one of the three parameter profiles per flow; original Akamai packet traces are not included"
+  }
+}
