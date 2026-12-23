@@ -6,7 +6,7 @@ The NS-3 simulation uses a custom reliable UDP application transport with TCP-li
 ## Contents
 
 - NS-3 wireless WAN scenarios and a Python packet simulation model.
-- Online loss detection, offline decision-tree training, data collection, and analysis scripts.
+- Online loss detection, offline decision-tree training, and analysis scripts.
 
 ## Requirements and start
 
