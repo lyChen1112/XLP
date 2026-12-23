@@ -1,4 +1,4 @@
-# XLP network simulation
+# XLP 
 
 Simulation tools for evaluating XLP loss detection.
 The NS-3 simulation uses a custom reliable UDP application transport with TCP-like congestion control, selective acknowledgments, retransmissions, and RTOs. The three loss detection rules are evaluated within this shared transport model. The simulation does not use the Linux TCP stack.
