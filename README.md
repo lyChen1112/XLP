@@ -20,10 +20,6 @@ python scripts/analyze_results.py
 
 Run an NS-3 scenario with `python scripts/run_ns3.py --ns3-dir /path/to/ns-3.46.1 --scenario multi_client_wan`. Available scenarios: `multi_client_wan`, `loss_profile_sweep`, `rack_window_sweep`, and `file_size_sweep`.
 
-## Data collection
-
-Flow metrics, per-request FCT, and packet samples are written as CSV under `data/`. Summaries are written to `results/`.
-
 ## Key files
 
 - `ns3/scratch/xlp-wan-scenario.cc` — NS-3 topology and transport scenario.
