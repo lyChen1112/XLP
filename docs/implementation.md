@@ -15,7 +15,3 @@ The FACK threshold, several RACK timing parameters, the trained XLP model file, 
 - `scripts/capture_training_data.py` creates packet samples from parameterized good/median/poor profiles. `scripts/label_samples.py` applies the retransmission/D-SACK proxy, and `scripts/train_model.py` trains and exports the model. `scripts/run_offline_cycle.py` runs those steps as a simulated two-hour update cycle. These are simulation inputs derived from profile averages.
 
 Both simulation paths are packet simulations. The Python event model is intended for fast training/workload sweeps. The C++ scenario provides the NS-3 wireless topology. The NS-3 runner uses one client for loss-profile and reordering-window runs, and three for multi-client WAN and file-size runs; mixture profiles are sampled for each one-client profile run. The stop time defaults to 30,000 simulated seconds so the 100 × 10 MB multi-client workload can finish. It stops with an error if any transfer remains incomplete. The paths share the detector definitions and exported features, but their raw outputs are tagged separately by `data_kind`.
-
-## File-size requests
-
-The Python workload command produces 100 KB, 500 KB, and 27 MB downloads and records per-request FCT and application goodput. Those sizes are simulation workloads. 
